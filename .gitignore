@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+labenv/
+
+# Environment variables
+.env
+
+# Azure
+.azure/
